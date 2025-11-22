@@ -1,0 +1,69 @@
+[
+  {
+    "name": "javascript",
+    "description": "JavaScript é uma linguagem de programação de alto nível.",
+    "anoCriacao": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+  },
+  {
+    "name": "python",
+    "description": "Python é uma linguagem de programação interpretada de alto nível.",
+    "anoCriacao": 1991,
+    "link": "https://docs.python.org/pt-br/3/"
+  },
+  {
+    "name": "java",
+    "description": "Java é uma linguagem de programação orientada a objetos, popular para aplicações empresariais e Android.",
+    "anoCriacao": 1995,
+    "link": "https://docs.oracle.com/en/java/"
+  },
+  {
+    "name": "c#",
+    "description": "C# (C Sharp) é uma linguagem moderna e orientada a objetos desenvolvida pela Microsoft para a plataforma .NET.",
+    "anoCriacao": 2000,
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+  },
+  {
+    "name": "c++",
+    "description": "C++ é uma linguagem de programação de propósito geral, sendo uma extensão da linguagem C com recursos de orientação a objetos.",
+    "anoCriacao": 1985,
+    "link": "https://devdocs.io/cpp/"
+  },
+  {
+    "name": "php",
+    "description": "PHP é uma linguagem de script de código aberto amplamente utilizada, especialmente adequada para o desenvolvimento web.",
+    "anoCriacao": 1995,
+    "link": "https://www.php.net/manual/pt_BR/"
+  },
+  {
+    "name": "typescript",
+    "description": "TypeScript é um superconjunto de JavaScript que adiciona tipagem estática opcional para construir aplicações robustas.",
+    "anoCriacao": 2012,
+    "link": "https://www.typescriptlang.org/docs/"
+  },
+  {
+    "name": "swift",
+    "description": "Swift é uma linguagem de programação poderosa e intuitiva criada pela Apple para desenvolver apps para iOS, Mac, Apple TV e Apple Watch.",
+    "anoCriacao": 2014,
+    "link": "https://developer.apple.com/documentation/swift"
+  },
+  {
+    "name": "go",
+    "description": "Go (ou Golang) é uma linguagem de programação de código aberto criada pelo Google, focada em simplicidade, confiabilidade e eficiência.",
+    "anoCriacao": 2009,
+    "link": "https://go.dev/doc/"
+  },
+  {
+    "name": "rust",
+    "description": "Rust é uma linguagem de programação focada em segurança de memória e concorrência, ideal para sistemas de alto desempenho.",
+    "anoCriacao": 2010,
+    "link": "https://www.rust-lang.org/learn"
+  },
+  {
+    "name": "kotlin",
+    "description": "Kotlin é uma linguagem de programação moderna e multiplataforma, sendo a linguagem preferida para o desenvolvimento Android.",
+    "anoCriacao": 2011,
+    "link": "https://kotlinlang.org/docs/home.html"
+  }
+
+]
